@@ -1,0 +1,12 @@
+{
+  "waves": [
+    { "time": 0, "enemies": 6, "pattern": "sine" },
+    { "time": 5, "enemies": 8, "pattern": "basic" },
+    { "time": 12, "enemies": 10, "pattern": "mixed" }
+  ],
+  "powerups": [
+    { "time": 4, "kind": "rapid" },
+    { "time": 10, "kind": "spread" },
+    { "time": 16, "kind": "shield" }
+  ]
+}

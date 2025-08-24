@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Star Runner — Arcade Shooter</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="ui">
+    <div class="hud">
+      <span>Score: <strong id="score">0</strong></span>
+      <span>Lives: <strong id="lives">3</strong></span>
+      <span>Level: <strong id="level">1</strong></span>
+      <span>High Score: <strong id="highscore">0</strong></span>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="panel">
+        <h1 id="overlay-title">Star Runner</h1>
+        <p id="overlay-sub">Dodge, shoot, collect power-ups.</p>
+        <div class="controls">
+          <p>Controls: ← → ↑ ↓ to move, Space to shoot, P to pause</p>
+        </div>
+        <button id="btn-start" class="btn">Start</button>
+        <button id="btn-restart" class="btn hidden">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

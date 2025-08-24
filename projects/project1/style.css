@@ -1,0 +1,62 @@
+body {
+  background: linear-gradient(135deg, #f9d1e5, #d0e6f7);
+  font-family: "Poppins", sans-serif;
+}
+
+.text-pink {
+  color: #ff4081;
+}
+
+#taskList .task-card {
+  background: #fff0f6;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.3s ease;
+}
+
+#taskList .task-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.task-text {
+  flex: 1;
+  margin: 0 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: 0.2s;
+}
+
+.task-btn:hover {
+  transform: scale(1.2);
+}
+
+.btn-pink {
+  background-color: #ff4081;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-pink:hover {
+  background-color: #ff1c63;
+}
